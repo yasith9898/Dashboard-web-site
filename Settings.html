@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Sidebar</title>
+    <link href="https://cdn.lineicons.com/4.0/lineicons.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <link rel="stylesheet" href="assents/css/style.css">
+        <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Include Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+      
+    <div class="d-flex">
+        <!-- Sidebar -->
+        <aside id="sidebar" class="sidebar-toggle ">
+            <div class="header-box px-3 pt-3 pb-4 d-flex justify-content-between">
+                <h1 class="fs-4 mt-3"><span class="bg-white text-dark rounded shadow px-2 me-2 ">CL</span><span class="text-white">Coding</span></h1>
+            </div>
+            <!-- Sidebar Navigation -->
+
+            <div class="header-box px-3 pt-3 pb-4 d-flex flex-column align-items-center">
+                <!-- User Image -->
+                <img src="assents/img/testimonials-1.jpg" alt="User" class="img-fluid rounded-circle mb-2" style="width: 80px; height: 80px;">
+                
+                <!-- Username -->
+                <span class="text-white fs-6">Admin</span>
+            </div>
+            
+            
+            <ul class="list-unstyled px-2 pt-3 pb-4 ">
+            
+            <li class=""><a href="index.html" class=" text-decoration-none px-3 py-2 d-block "><i class="fa fa-home mx-2"></i>Dashboard</a></li>
+            <li class=""><a href="projects.html" class="text-decoration-none px-3 py-2 d-block"><i class="fa fa-th-list mx-2"></i>Projects</a></li>
+            <li class=""><a href="message.html" class="text-decoration-none px-3 py-2 d-block">
+                <span><i class="fa fa-comments mx-2"></i>Messages</span>
+                <span class="bg-dark rounded-pill text-white py-0">02</span>
+            </a>
+            </li>     
+            <li class=""><a href="services.html" class="text-decoration-none px-3 py-2 d-block"><i class="fa fa-envelope mx-2"></i>Services</a></li>
+            <li class=""><a href="customers.html" class="text-decoration-none px-3 py-2 d-block"><i class="fa fa-user mx-2"></i>Custormers</a></li>
+            <hr class="h-color mx-3" style="background: rgb(255, 255, 255);">
+            <li class="active"><a href="Settings.html" class="text-decoration-none px-3 py-2 d-block"><i class="fa fa-cog mx-2" ></i>Settings</a></li>
+            <li class=""><a href="notifications.html" class="text-decoration-none px-3 py-2 d-block"><i class="fa fa-bell mx-2"></i>Notifications</a></li>
+        
+        </ul>
+        
+        
+            <!-- Sidebar Navigation Ends -->
+            
+        </aside>
+        <!-- Sidebar Ends -->
+        <!-- Main Component -->
+        <div class="main">
+           
+     <nav class="navbar navbar-expand-md bg-black p-2" >
+            <div class="container-fluid ">
+                
+                <button class="toggler-btn" type="button">
+                    <i class="lni lni-text-align-left" style="color: antiquewhite;"></i>
+                </button>
+
+                <div class="d-flex justify-content-between sidebar-toggler ">
+                    <a class="navbar-brand fs-4" href="#"><span class="bg-dark rounded px-2 py-o text-white d-md-none d-block">CL</span></a>
+                </div>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+              
+                  <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+                    <form class="d-flex justify-content-center " role="search">
+                        <div class="input-group col-12 col-md-6">
+                          <span class="input-group-text">
+                            <i class="fas fa-search"></i> <!-- FontAwesome Search Icon -->
+                          </span>
+                          <input class="form-control" type="search" placeholder="Search" aria-label="Search">
+                        </div>
+                      </form>
+                      
+                      <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle mx-5" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color: aliceblue;">
+                              Profile
+                            </a>
+                            <ul class="dropdown-menu">
+                              <li><a class="dropdown-item" href="#">My profile</a></li>
+                              <li><a class="dropdown-item" href="#">Settings</a></li>
+                              <li><hr class="dropdown-divider"></li>
+                              <li><a class="dropdown-item" href="#">Log Out</a></li>
+                            </ul>
+                          </li>
+                    </ul>
+                  </div>
+            </div>
+          </nav><!--/ Navbar section -->
+
+            <main class="p-3 bg-body-secondary " >
+                <div class="container-fluid bg-body-tertiary" style="border-radius: 16px;" >
+                    <div class="dashboard-content">
+                        <h2 class="p-3">Settings</h2>
+                     
+        <!-- start -->
+<div class="settings-section mx-3 p-3 rounded shadow mb-5">
+    <div class="settings-header">
+        <h5>Account Settings</h5>
+        <p>Manage your settings and preferences.</p>
+    </div>
+    
+    <!-- Tabs for different settings sections -->
+    <ul class="nav nav-tabs" id="settings-tab" role="tablist">
+        <li class="nav-item" role="presentation">
+            <a class="nav-link active" id="general-settings-tab" data-bs-toggle="tab" href="#general-settings" role="tab" aria-controls="general-settings" aria-selected="true">General</a>
+        </li>
+        <li class="nav-item" role="presentation">
+            <a class="nav-link" id="profile-settings-tab" data-bs-toggle="tab" href="#profile-settings" role="tab" aria-controls="profile-settings" aria-selected="false">Profile</a>
+        </li>
+        <li class="nav-item" role="presentation">
+            <a class="nav-link" id="password-settings-tab" data-bs-toggle="tab" href="#password-settings" role="tab" aria-controls="password-settings" aria-selected="false">Password</a>
+        </li>
+        <li class="nav-item" role="presentation">
+            <a class="nav-link" id="notification-settings-tab" data-bs-toggle="tab" href="#notification-settings" role="tab" aria-controls="notification-settings" aria-selected="false">Notifications</a>
+        </li>
+    </ul>
+
+    <!-- Tab Content -->
+    <div class="tab-content pt-3" id="settings-tabContent">
+        <!-- General Settings -->
+        <div class="tab-pane fade show active" id="general-settings" role="tabpanel" aria-labelledby="general-settings-tab">
+            <form>
+                <div class="mb-3">
+                    <label for="timezone" class="form-label">Time Zone</label>
+                    <select class="form-select" id="timezone">
+                        <option selected>Choose your time zone</option>
+                        <option value="GMT">GMT</option>
+                        <option value="EST">EST</option>
+                        <option value="CST">CST</option>
+                        <option value="PST">PST</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label for="language" class="form-label">Language</label>
+                    <select class="form-select" id="language">
+                        <option selected>Choose your language</option>
+                        <option value="en">English</option>
+                        <option value="es">Spanish</option>
+                        <option value="fr">French</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Save Changes</button>
+            </form>
+        </div>
+
+        <!-- Profile Settings -->
+        <div class="tab-pane fade" id="profile-settings" role="tabpanel" aria-labelledby="profile-settings-tab">
+            <form>
+                <div class="mb-3">
+                    <label for="full-name" class="form-label">Full Name</label>
+                    <input type="text" class="form-control" id="full-name" placeholder="Enter your full name" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email-address" class="form-label">Email Address</label>
+                    <input type="email" class="form-control" id="email-address" placeholder="Enter your email address" required>
+                </div>
+                <div class="mb-3">
+                    <label for="profile-picture" class="form-label">Profile Picture</label>
+                    <input type="file" class="form-control" id="profile-picture">
+                </div>
+                <button type="submit" class="btn btn-primary">Update Profile</button>
+            </form>
+        </div>
+
+        <!-- Password Settings -->
+        <div class="tab-pane fade" id="password-settings" role="tabpanel" aria-labelledby="password-settings-tab">
+            <form>
+                <div class="mb-3">
+                    <label for="current-password" class="form-label">Current Password</label>
+                    <input type="password" class="form-control" id="current-password" placeholder="Enter current password" required>
+                </div>
+                <div class="mb-3">
+                    <label for="new-password" class="form-label">New Password</label>
+                    <input type="password" class="form-control" id="new-password" placeholder="Enter new password" required>
+                </div>
+                <div class="mb-3">
+                    <label for="confirm-password" class="form-label">Confirm New Password</label>
+                    <input type="password" class="form-control" id="confirm-password" placeholder="Confirm new password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Change Password</button>
+            </form>
+        </div>
+
+        <!-- Notification Settings -->
+        <div class="tab-pane fade" id="notification-settings" role="tabpanel" aria-labelledby="notification-settings-tab">
+            <form>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="email-notifications" checked>
+                    <label class="form-check-label" for="email-notifications">
+                        Receive email notifications
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="sms-notifications" checked>
+                    <label class="form-check-label" for="sms-notifications">
+                        Receive SMS notifications
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="app-notifications" checked>
+                    <label class="form-check-label" for="app-notifications">
+                        Enable app push notifications
+                    </label>
+                </div>
+                <button type="submit" class="btn btn-dark">Save Notifications</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<div class="settings-section shadow p-3 mx-3 rounded">
+    <div class="settings-header">
+        <h5>Advanced Settings</h5>
+        <p>Manage your advanced preferences for your account and dashboard.</p>
+    </div>
+
+    <!-- Tabs for different advanced settings -->
+    <ul class="nav nav-tabs" id="advanced-settings-tab" role="tablist">
+        <li class="nav-item" role="presentation">
+            <a class="nav-link active" id="theme-settings-tab" data-bs-toggle="tab" href="#theme-settings" role="tab" aria-controls="theme-settings" aria-selected="true">Theme</a>
+        </li>
+        <li class="nav-item" role="presentation">
+            <a class="nav-link" id="privacy-settings-tab" data-bs-toggle="tab" href="#privacy-settings" role="tab" aria-controls="privacy-settings" aria-selected="false">Privacy</a>
+        </li>
+        <li class="nav-item" role="presentation">
+            <a class="nav-link" id="security-settings-tab" data-bs-toggle="tab" href="#security-settings" role="tab" aria-controls="security-settings" aria-selected="false">Security</a>
+        </li>
+        <li class="nav-item" role="presentation">
+            <a class="nav-link" id="account-management-tab" data-bs-toggle="tab" href="#account-management" role="tab" aria-controls="account-management" aria-selected="false">Account</a>
+        </li>
+    </ul>
+
+    <!-- Tab Content -->
+    <div class="tab-content pt-3" id="advanced-settings-tabContent">
+        <!-- Theme Settings -->
+        <div class="tab-pane fade show active" id="theme-settings" role="tabpanel" aria-labelledby="theme-settings-tab">
+            <form>
+                <div class="mb-3">
+                    <label for="theme" class="form-label">Select Theme</label>
+                    <select class="form-select" id="theme">
+                        <option value="light" selected>Light</option>
+                        <option value="dark">Dark</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label for="primary-color" class="form-label">Primary Color</label>
+                    <input type="color" class="form-control" id="primary-color" value="#4CAF50">
+                </div>
+                <div class="mb-3">
+                    <label for="font-size" class="form-label">Font Size</label>
+                    <input type="range" class="form-range" id="font-size" min="12" max="30" step="1" value="16">
+                    <small id="font-size-info">Current size: 16px</small>
+                </div>
+                <button type="submit" class="btn btn-primary">Save Theme Settings</button>
+            </form>
+        </div>
+
+        <!-- Privacy Settings -->
+        <div class="tab-pane fade" id="privacy-settings" role="tabpanel" aria-labelledby="privacy-settings-tab">
+            <form>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="share-data" checked>
+                    <label class="form-check-label" for="share-data">
+                        Share data with third parties for analytics
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="profile-visible">
+                    <label class="form-check-label" for="profile-visible">
+                        Make my profile visible to others
+                    </label>
+                </div>
+                <button type="submit" class="btn btn-primary">Save Privacy Settings</button>
+            </form>
+        </div>
+
+        <!-- Security Settings -->
+        <div class="tab-pane fade" id="security-settings" role="tabpanel" aria-labelledby="security-settings-tab">
+            <form>
+                <div class="mb-3">
+                    <label for="two-factor" class="form-label">Enable Two-Factor Authentication</label>
+                    <input class="form-check-input" type="checkbox" id="two-factor">
+                </div>
+                <div class="mb-3">
+                    <label for="recovery-email" class="form-label">Recovery Email Address</label>
+                    <input type="email" class="form-control" id="recovery-email" placeholder="Enter recovery email">
+                </div>
+                <button type="submit" class="btn btn-dark">Save Security Settings</button>
+            </form>
+        </div>
+
+        <!-- Account Settings -->
+        <div class="tab-pane fade" id="account-management" role="tabpanel" aria-labelledby="account-management-tab">
+            <form>
+                <div class="mb-3">
+                    <label for="deactivate-account" class="form-label">Deactivate Account</label>
+                    <button type="button" class="btn btn-danger" id="deactivate-account">Deactivate</button>
+                    <small id="deactivate-info">This will disable your account temporarily.</small>
+                </div>
+                <div class="mb-3">
+                    <label for="delete-account" class="form-label">Delete Account Permanently</label>
+                    <button type="button" class="btn btn-danger" id="delete-account">Delete</button>
+                    <small id="delete-info">This action is irreversible.</small>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-12">
+            <div class="bg-light p-4 rounded shadow ">
+                <h5 class="mb-4">Theme Settings</h5>
+                <p class="mb-4">In this section, you can fine-tune various preferences to ensure your experience is personalized and secure.</p>
+
+                <!-- Theme Settings -->
+                <div class="mb-4">
+                    
+                    <div class="form-group">
+                        <label for="theme-select">Select Theme:</label>
+                        <select class="form-control" id="theme-select">
+                            <option value="light">Light</option>
+                            <option value="dark">Dark</option>
+                        </select>
+                    </div>
+                    <div class="form-group mt-3">
+                        <label for="primary-color">Primary Color:</label>
+                        <input type="color" class="form-control" id="primary-color" value="#007bff">
+                    </div>
+                    <div class="form-group mt-3">
+                        <label for="font-size">Font Size:</label>
+                        <input type="range" class="form-control" id="font-size" min="12" max="24" step="1" value="16">
+                    </div>
+                </div>
+
+                <!-- Privacy Settings -->
+                <div class="mb-4 shadow mx-3 p-3">
+                    <h5>Privacy Settings</h5>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="data-sharing" checked>
+                        <label class="form-check-label" for="data-sharing">
+                            Share my data with third parties for analytics
+                        </label>
+                    </div>
+                    <div class="form-check mt-2">
+                        <input class="form-check-input" type="checkbox" id="profile-visibility" checked>
+                        <label class="form-check-label" for="profile-visibility">
+                            Make my profile visible to others
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Security Settings -->
+                <div class="mb-4 shadow mx-3 p-3">
+                    <h5>Security Settings</h5>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="two-factor-auth" checked>
+                        <label class="form-check-label" for="two-factor-auth">
+                            Enable Two-Factor Authentication (2FA)
+                        </label>
+                    </div>
+                    <div class="form-group mt-3">
+                        <label for="recovery-email">Recovery Email:</label>
+                        <input type="email" class="form-control" id="recovery-email" placeholder="Enter recovery email address">
+                    </div>
+                </div>
+
+                <!-- Account Management -->
+                <div class="mb-4 shadow mx-3 p-3">
+                    <h5>Account Management</h5>
+                    <div class="form-group">
+                        <button class="btn btn-warning" id="deactivate-account">Deactivate Account</button>
+                    </div>
+                    <div class="form-group mt-3">
+                        <button class="btn btn-danger" id="delete-account">Delete Account</button>
+                    </div>
+                </div>
+
+                <!-- Save Settings -->
+                <div class="mt-4 text-right">
+                    <button class="btn btn-primary">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+                    
+                    
+                    </div>
+                </div>
+                <!-- Footer Start -->
+<div class="container-fluid pt-4 px-4">
+    <div class="bg-dark-subtle rounded-top p-4">
+        <div class="row">
+            <div class="col-12 col-sm-6 text-center text-sm-start">
+                &copy; <a href="#" class="fw-bold text-dark"style="text-decoration: none;" ><span class="fw-bold p-1 rounded-3" style="background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);">CL</span>Coding</a>, All Rights Reserved.
+            </div>
+            <div class="col-12 col-sm-6 text-center text-sm-end">
+                <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+                Designed By <a href="" class="fw-bold text-dark" style="text-decoration: none;">Web developer</a>
+                </br>
+                Distributed By <a class="border-bottom fw-bold text-dark" href="" target="_blank" style="text-decoration: none;">Admin</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Footer End -->
+
+                </div>
+                
+            </main>
+        </div>
+    </div>
+    <script src="assents/js/script.js"></script>
+    <script src="bootstrap-5.3.3-dist/js/bootstrap.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+<!-- jQuery from jQuery's official CDN -->
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+     <!-- Include Bootstrap 5 CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Include DateTimePicker CSS -->
+<link href="https://cdn.jsdelivr.net/npm/tempusdominus-bootstrap-4@5.1.1/build/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+<!-- Include Moment.js -->
+<script src="https://cdn.jsdelivr.net/npm/moment@2.29.1/moment.min.js"></script>
+
+<!-- Include DateTimePicker JS -->
+<script src="https://cdn.jsdelivr.net/npm/tempusdominus-bootstrap-4@5.1.1/build/js/tempusdominus-bootstrap-4.min.js"></script>
+
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Initialize the datetime picker
+    $(document).ready(function () {
+        $('#calender').datetimepicker({
+            inline: true,
+            format: 'L'
+        });
+    });
+</script>
+
+
+    </body>
+
+</html>
+
+
+
+

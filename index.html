@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Sidebar</title>
+    <link href="https://cdn.lineicons.com/4.0/lineicons.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <link rel="stylesheet" href="assents/css/style.css">
+        <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   
+</head>
+
+<body>
+      
+    <div class="d-flex">
+        <!-- Sidebar -->
+        <aside id="sidebar" class="sidebar-toggle ">
+            <div class="header-box px-3 pt-3 pb-4 d-flex justify-content-between">
+                <h1 class="fs-4 mt-3"><span class="bg-white text-dark rounded shadow px-2 me-2 ">CL</span><span class="text-white">Coding</span></h1>
+            </div>
+            <!-- Sidebar Navigation -->
+
+            <div class="header-box px-3 pt-3 pb-4 d-flex flex-column align-items-center">
+                <!-- User Image -->
+                <img src="assents/img/testimonials-1.jpg" alt="User" class="img-fluid rounded-circle mb-2" style="width: 80px; height: 80px;">
+                
+                <!-- Username -->
+                <span class="text-white fs-6">Admin</span>
+            </div>
+            
+            
+            <ul class="list-unstyled px-2 pt-3 pb-4 ">
+            
+            <li class="active"><a href="index.html" class=" text-decoration-none px-3 py-2 d-block "><i class="fa fa-home mx-2"></i>Dashboard</a></li>
+            <li class=""><a href="projects.html" class="text-decoration-none px-3 py-2 d-block"><i class="fa fa-th-list mx-2"></i>Projects</a></li>
+            <li class=""><a href="message.html" class="text-decoration-none px-3 py-2 d-block">
+                <span><i class="fa fa-comments mx-2"></i>Messages</span>
+                <span class="bg-dark rounded-pill text-white py-0">02</span>
+            </a>
+            </li>     
+            <li class=""><a href="services.html" class="text-decoration-none px-3 py-2 d-block"><i class="fa fa-envelope mx-2"></i>Services</a></li>
+            <li class=""><a href="customers.html" class="text-decoration-none px-3 py-2 d-block"><i class="fa fa-user mx-2"></i>Custormers</a></li>
+            <hr class="h-color mx-3" style="background: rgb(255, 255, 255);">
+            <li class=""><a href="Settings.html" class="text-decoration-none px-3 py-2 d-block"><i class="fa fa-cog mx-2" ></i>Settings</a></li>
+            <li class=""><a href="notifications.html" class="text-decoration-none px-3 py-2 d-block"><i class="fa fa-bell mx-2"></i>Notifications</a></li>
+        
+        </ul>
+        
+        
+            <!-- Sidebar Navigation Ends -->
+            
+        </aside>
+        <!-- Sidebar Ends -->
+        <!-- Main Component -->
+        <div class="main">
+           
+     <nav class="navbar navbar-expand-md bg-black p-2" >
+            <div class="container-fluid">
+                
+                <button class="toggler-btn" type="button">
+                    <i class="lni lni-text-align-left" style="color: antiquewhite;"></i>
+                </button>
+
+                <div class="d-flex justify-content-between sidebar-toggler ">
+                    <a class="navbar-brand fs-4" href="#"><span class="bg-dark rounded px-2 py-o text-white d-md-none d-block">CL</span></a>
+                </div>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+              
+                  <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+                    <form class="d-flex justify-content-center " role="search">
+                        <div class="input-group col-12 col-md-6">
+                          <span class="input-group-text">
+                            <i class="fas fa-search"></i> <!-- FontAwesome Search Icon -->
+                          </span>
+                          <input class="form-control" type="search" placeholder="Search" aria-label="Search">
+                        </div>
+                      </form>
+                      
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle mx-5" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color: aliceblue;">
+                              Profile
+                            </a>
+                            <ul class="dropdown-menu">
+                              <li><a class="dropdown-item" href="#">My profile</a></li>
+                              <li><a class="dropdown-item" href="#">Settings</a></li>
+                              <li><hr class="dropdown-divider"></li>
+                              <li><a class="dropdown-item" href="#">Log Out</a></li>
+                            </ul>
+                          </li>
+                    </ul>
+                  </div>
+            </div>
+          </nav><!--/ Navbar section -->
+
+            <main class="p-3 bg-body-secondary " >
+                <div class="container-fluid bg-body-tertiary" style="border-radius: 16px;" >
+                    <div class="dashboard-content">
+                        <h2 class="p-3">Dashboard</h2>
+                      <!-- Sale & Revenue Start -->
+            <div class="container-fluid pt-4 px-4 ">
+                <div class="row g-4">
+                    <div class="col-sm-6 col-xl-3 ">
+                        <div class="bg-light rounded d-flex align-items-center justify-content-between p-4 shadow">
+                            <i class="fa fa-tachometer-alt fa-3x text-dark"></i>
+                            <div class="ms-3">
+                                <p class="mb-2">Project</p>
+                                <h6 class="mb-0">45</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-xl-3">
+                        <div class="bg-light rounded d-flex align-items-center justify-content-between p-4 shadow">
+                            <i class="fa fa-chart-simple fa-3x text-dark"></i>
+                            <div class="ms-3">
+                                <p class="mb-2">Completed</p>
+                                <h6 class="mb-0">34</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-xl-3">
+                        <div class="bg-light rounded d-flex align-items-center justify-content-between p-4 shadow">
+                            
+                            <i class="fa fa-chart-line fa-3x text-dark"></i>
+                            <div class="ms-3">
+                                <p class="mb-2">Today project</p>
+                                <h6 class="mb-0">10</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-xl-3">
+                        <div class="bg-light rounded d-flex align-items-center justify-content-between p-4 shadow">
+                            <i class="fa fa-chart-pie fa-3x text-dark"></i>
+                            <div class="ms-3">
+                                <p class="mb-2">Total Earn</p>
+                                <h6 class="mb-0">$135</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Sale & Revenue End -->
+
+             <!-- Widgets Start -->
+            <div class="container-fluid pt-4 px-4">
+                <div class="row g-4">
+                    <div class="col-sm-12 col-md-6 col-xl-4  Messages-card">
+                        <div class="h-100 bg-light rounded p-4 shadow">
+                            <div class="d-flex align-items-center justify-content-between mb-2">
+                                <h6 class="mb-0"><i class="fa fa-comments mx-2"></i>Messages</h6>
+                                <a href="">Show All</a>
+                            </div>
+                            <div class="d-flex align-items-center border-bottom py-3">
+                                <img class="rounded-circle flex-shrink-0" src="assents/img/testimonials-3.jpg" alt="" style="width: 40px; height: 40px;">
+                                <div class="w-100 ms-3">
+                                    <div class="d-flex w-100 justify-content-between">
+                                        <h6 class="mb-0">custormer 01</h6>
+                                        <small>15 minutes ago</small>
+                                    </div>
+                                    <span>project message goes here...</span>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center border-bottom py-3">
+                                <img class="rounded-circle flex-shrink-0" src="assents/img/testimonials-4.jpg" alt="" style="width: 40px; height: 40px;">
+                                <div class="w-100 ms-3">
+                                    <div class="d-flex w-100 justify-content-between">
+                                        <h6 class="mb-0">custormer 02</h6>
+                                        <small>15 minutes ago</small>
+                                    </div>
+                                    <span>project message goes here...</span>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center border-bottom py-3">
+                                <img class="rounded-circle flex-shrink-0" src="assents/img/testimonials-5.webp" alt="" style="width: 40px; height: 40px;">
+                                <div class="w-100 ms-3">
+                                    <div class="d-flex w-100 justify-content-between">
+                                        <h6 class="mb-0">custormer 03</h6>
+                                        <small>15 minutes ago</small>
+                                    </div>
+                                    <span>project message goes here...</span>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center pt-3">
+                                <img class="rounded-circle flex-shrink-0" src="assents/img/testimonials-1.jpg" alt="" style="width: 40px; height: 40px;">
+                                <div class="w-100 ms-3">
+                                    <div class="d-flex w-100 justify-content-between">
+                                        <h6 class="mb-0">custormer 04</h6>
+                                        <small>15 minutes ago</small>
+                                    </div>
+                                    <span>project message goes here...</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-md-6 col-xl-4 ">
+                        <div class="h-100 bg-light rounded p-4 shadow">
+                            <div class="d-flex align-items-center justify-content-between mb-4">
+                                <h6 class="mb-0"><i class="fa fa-project-diagram mx-2"></i>Services</h6>
+                                <a href="">Show All</a>
+                            </div>
+                            <div id="services">
+                                <ul class="list-unstyled">
+                                    <li class="service-item py-2 d-flex justify-content-between align-items-center">
+                                        <span>Web Development</span>
+                                        <span class="badge bg-primary text-white">New</span>
+                                    </li>
+                                    <li class="service-item py-2 d-flex justify-content-between align-items-center">
+                                        <span>Mobile App Development</span>
+                                        <span class="badge bg-success text-white">Popular</span>
+                                    </li>
+                                    <li class="service-item py-2 d-flex justify-content-between align-items-center">
+                                        <span>SEO Optimization</span>
+                                        <span class="badge bg-warning text-dark">Trending</span>
+                                    </li>
+                                    <li class="service-item py-2 d-flex justify-content-between align-items-center">
+                                        <span>Cloud Hosting</span>
+                                        <span class="badge bg-danger text-white">Limited Time</span>
+                                    </li>
+                                    <li class="service-item py-2 d-flex justify-content-between align-items-center">
+                                        <span>E-commerce Solutions</span>
+                                        <span class="badge bg-info text-white">New</span>
+                                    </li>
+                                    <li class="service-item py-2 d-flex justify-content-between align-items-center">
+                                        <span>Graphic Design</span>
+                                        <span class="badge bg-secondary text-white">Popular</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-md-6 col-xl-4  ">
+                        <div class="h-100 bg-light rounded p-4 shadow" style="background-color: aliceblue;border-radius: 15px;">
+                            <div class="d-flex align-items-center justify-content-between mb-4">
+                                <h6 class="mb-0"><i class="fa fa-list mx-2"></i>Projects List</h6>
+                                <a href="">Show All</a>
+                            </div>
+                            <div class="d-flex mb-2">
+                                <input class="form-control bg-transparent" type="text" placeholder="Enter task">
+                                <button type="button" class="btn btn-primary ms-2">Add</button>
+                            </div>
+                            <div class="d-flex align-items-center border-bottom py-2">
+                                <input class="form-check-input m-0" type="checkbox">
+                                <div class="w-100 ms-3">
+                                    <div class="d-flex w-100 align-items-center justify-content-between">
+                                        <span>Project task goes here...</span>
+                                        <button class="btn btn-sm"><i class="fa fa-times"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center border-bottom py-2">
+                                <input class="form-check-input m-0" type="checkbox">
+                                <div class="w-100 ms-3">
+                                    <div class="d-flex w-100 align-items-center justify-content-between">
+                                        <span>Project task goes here...</span>
+                                        <button class="btn btn-sm"><i class="fa fa-times"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center border-bottom py-2">
+                                <input class="form-check-input m-0" type="checkbox" checked>
+                                <div class="w-100 ms-3">
+                                    <div class="d-flex w-100 align-items-center justify-content-between">
+                                        <span><del>Project task goes here...</del></span>
+                                        <button class="btn btn-sm text-primary"><i class="fa fa-times"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center border-bottom py-2">
+                                <input class="form-check-input m-0" type="checkbox">
+                                <div class="w-100 ms-3">
+                                    <div class="d-flex w-100 align-items-center justify-content-between">
+                                        <span>project task goes here...</span>
+                                        <button class="btn btn-sm"><i class="fa fa-times"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center pt-2">
+                                <input class="form-check-input m-0" type="checkbox">
+                                <div class="w-100 ms-3">
+                                    <div class="d-flex w-100 align-items-center justify-content-between">
+                                        <span>project task goes here...</span>
+                                        <button class="btn btn-sm"><i class="fa fa-times"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Widgets End -->
+ 
+
+
+                    
+                    
+                    </div>
+                </div>
+                <!-- Footer Start -->
+<div class="container-fluid pt-4 px-4">
+    <div class="bg-dark-subtle rounded-top p-4">
+        <div class="row">
+            <div class="col-12 col-sm-6 text-center text-sm-start">
+                &copy; <a href="#" class="fw-bold text-dark" style="text-decoration: none;" ><span class="fw-bold p-1 rounded-3" style="background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);">CL</span>Coding</a>, All Rights Reserved.
+            </div>
+            <div class="col-12 col-sm-6 text-center text-sm-end">
+                <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+                Designed By <a href="" class="fw-bold text-dark" style="text-decoration: none;">Web developer</a>
+                </br>
+                Distributed By <a class="border-bottom fw-bold text-dark" href="" target="_blank" style="text-decoration: none;">Admin</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Footer End -->
+
+                </div>
+                
+            </main>
+        </div>
+    </div>
+    <script src="assents/js/script.js"></script>
+    <script src="bootstrap-5.3.3-dist/js/bootstrap.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+<!-- jQuery from jQuery's official CDN -->
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+    </body>
+
+</html>
